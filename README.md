@@ -5,7 +5,7 @@ Jeu d'enquête et de bluff pour 3 à 8 joueurs, avec un téléphone chacun ou un
 Jouer : https://thomasdebugger.github.io/meurtre-au-chalet/
 
 - `index.html` : le jeu (histoires, règles, fiches, carnet de notes, QR codes)
-- `voix.js` : la narration, chargée seulement sur le téléphone du narrateur
+- `voix/` : la narration, lue seulement sur le téléphone du narrateur
 - `express/` : l'ancienne version, plus courte
 - `img/` : le chalet, les personnages et les scènes
 
