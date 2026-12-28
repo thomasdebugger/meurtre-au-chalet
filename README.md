@@ -1,6 +1,6 @@
 # Meurtre au chalet
 
-Jeu d'enquête et de bluff pour 3 à 8 joueurs, avec un téléphone chacun ou un seul pour tous. Sur 2 à 4 nuits, il faut trouver le coupable, l'arme et le lieu.
+Jeu d'enquête et de bluff pour 3 à 8 joueurs, avec un téléphone chacun ou un seul pour tous. Sur 2 à 4 nuits, il faut trouver le coupable et son mobile.
 
 Jouer : https://thomasdebugger.github.io/meurtre-au-chalet/
 
